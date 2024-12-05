@@ -2,6 +2,15 @@
 ### **Compute**
 --
 
+## **Community Edition**
+
+* 
+* 
+
+
+
+## **Azure databrick**
+
 * Configration
 * Notebook
 * Libraries
