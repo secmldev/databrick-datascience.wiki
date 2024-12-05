@@ -1,4 +1,4 @@
-Steps to Signup and login into AZURE Databricks community edition.
+### Steps to Signup and login into AZURE Databrick community edition.
 Please watch the very specific youtube video with below link.
 
 https://www.youtube.com/watch?v=laeuQnNuiqs&list=PLMWaZteqtEaKi4WAePWtCSQCfQpvBT2U1&index=4
