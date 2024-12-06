@@ -7,7 +7,7 @@ First open the URL
      * https://databricks.com/try-databricks. Fill the form with below details.
      * personal email id. ( Do not use official email id)
      * intended use case: "Education & learning purpose"
- 3. Click on "Sign Up" button and you will redirect to a page where two option will be displayed "Databricks platform Free Trail" and 
+ 3. Click on "Sign Up" button and you will redirect to a page where two option will be displayed "Databricks platform Free Trial" and 
     "Databricks Community Edition"
  4. Please click on "Databricks Community Edition" and it will send an email to your email id, which you provided during
     sign up process. 
