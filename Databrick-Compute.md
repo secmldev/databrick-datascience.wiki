@@ -15,7 +15,7 @@ Here are some pricing models for Azure Databricks compute: 
 
 
 
-* Databrik runtime version:
+****##  Databrik runtime version:****
 
 Databricks Runtime versions are released on a regular basis:
 
@@ -27,6 +27,8 @@ Databricks Runtime versions are released on a regular basis:
 
 Ref:
 * https://learn.microsoft.com/en-us/azure/databricks/release-notes/runtime/databricks-runtime-ver
+* Databricks Unit (DBU) is a unit of processing power that Databricks uses to bill users for the computational resources they use on the 
+  Databricks Lakehouse Data Platform.
 
 
 
