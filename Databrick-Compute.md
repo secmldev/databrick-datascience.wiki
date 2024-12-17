@@ -15,7 +15,7 @@ Here are some pricing models for Azure Databricks compute: 
 
 
 
-****##  **Databrik runtime version**:****
+###  **Databrik runtime version**
 
 Databricks Runtime versions are released on a regular basis:
 
