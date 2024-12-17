@@ -31,6 +31,21 @@ Ref:
   Databricks Lakehouse Data Platform.
 
 
+## DBU Details
+
+* What it measures
+* DBUs measure the amount of processing power used per hour. They encapsulate the total use of compute resources like CPU, memory, and I/O. 
+* How it's billed
+* Databricks bills users based on per-second usage. To calculate the total cost, multiply the number of DBUs used by the dollar rate for each 
+  DBU. 
+
+* DBU usage depends on several factors, including: 
+* Instance size and type: The size and type of instance running Azure Databricks 
+* Workload type: The type of workload, such as SQL, data science, or machine learning 
+* Cloud provider: The cloud provider (AWS, Azure, or GCP) where the Databricks workspace is deployed 
+* Cloud region: The cloud region where the Databricks workspace is located 
+* Databricks Edition: The Databricks Edition, such as Standard, Premium, or Enterprise 
+* The DBU model ensures that users only pay for the compute power they utilize. Databricks also offers features like auto-scaling and auto-termination to help manage compute costs
 
 
 
